@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "CheetaM"
 include(":app")
- 
+include(":templates:android-library")

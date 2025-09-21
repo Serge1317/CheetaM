@@ -15,6 +15,8 @@ android {
 
 dependencies {
 
+    implementation(project(":templates:android-library"))
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
