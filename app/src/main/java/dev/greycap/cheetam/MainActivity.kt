@@ -13,17 +13,23 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import dev.greycap.cheetam.ui.theme.CheetaMTheme
 import dev.greycap.templates.android_library.DemoLibrary
-
+import dev.greycap.templates.kotlin_library.KotlinLibrary
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        KotlinLibrary()
+
         setContent {
             CheetaMTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    val androidLib = DemoLibrary().hello()
+                    val kotlinLib = KotlinLibrary().hello()
+
                     Greeting(
-                        name = DemoLibrary().hello(),
+                        name = "$androidLib and $kotlinLib",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
