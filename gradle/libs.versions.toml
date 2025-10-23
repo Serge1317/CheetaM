@@ -34,7 +34,6 @@ plugin-kotlin-jvm = { module = "org.jetbrains.kotlin.jvm:org.jetbrains.kotlin.jv
 
 
 [plugins]
-
 #/buildSrc/src/main/java/
 custom-android-application = {id = "custom-android-application"}
 custom-android-library = { id = "custom-android-library" }

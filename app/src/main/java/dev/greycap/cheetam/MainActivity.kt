@@ -14,6 +14,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import dev.greycap.cheetam.ui.theme.CheetaMTheme
 import dev.greycap.templates.android_library.DemoLibrary
 import dev.greycap.templates.kotlin_library.KotlinLibrary
+import dev.greycap.templates.feature.domain.FeatureDomain
+import dev.greycap.templates.feature.presentation.FeaturePresentation
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -21,6 +23,9 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
 
         KotlinLibrary()
+        DemoLibrary()
+        FeatureDomain()
+        FeaturePresentation()
 
         setContent {
             CheetaMTheme {
